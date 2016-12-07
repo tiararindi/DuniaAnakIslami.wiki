@@ -27,10 +27,10 @@ Kegunaan aplikasi ini untuk mempermudah pemilik les privat dalam melakukan penda
 * Nama    : Dewi Azizah Sugiono<br>
 * Kelas  : XII RPL 3<br>
 * No. Urut : 10<br>
-* NIS : 4321/1219<br>
+* NIS : 4321/1219
 * User : xwiksco<br><br>
 
-* Nama    : Muhammad Yahya Dwiyantara<br>
+* Nama    : Muhammad Yahya Dwiyantara
 * Kelas  : XII RPL 3<br>
 * No. Urut : 20<br>
 * NIS : 4392/1290<br>
